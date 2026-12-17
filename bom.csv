@@ -1,0 +1,5 @@
+Comment,Designator,Footprint,Quantity,Manufacturer Part Number,LCSC Part Number
+NT3H2111W0FHKH,U1,NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,1,NT3H2111W0FHKH,
+220nF,C1,C_0603_1608Metric,1,,
+47 ohm,R1,R_0603_1608Metric,1,,
+LED,D1,LED_0805_2012Metric,1,,
